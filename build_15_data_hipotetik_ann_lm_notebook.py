@@ -19,7 +19,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "15_Data_Hipotetik_Berlabel_ANN_LM.ipynb"
-REPO_RAW = ("https://raw.githubusercontent.com/vousmeevoyez/public-files/"
+REPO_RAW = ("https://raw.githubusercontent.com/kelvindesman/public-files/"
             "refs/heads/main/tabel_sensor4_generated.csv")
 
 SRC11 = (HERE / "build_11_annlm_real_notebook.py").read_text()
@@ -124,12 +124,42 @@ cells.append(code(r"""DATA_NAME = "tabel_sensor4_generated.csv"
 REPO_RAW = "%s"
 SENSORS = ["kelembaban1", "kelembaban2", "kelembaban3", "kelembaban4"]
 
+def _ambil_cermin(url, timeout=180):
+    # Unduh url; bila raw.githubusercontent.com diblokir (gagal 443), coba cermin jsDelivr.
+    # Urutan: GitHub raw -> jsDelivr -> jsDelivr versi .xz (untuk file > 20 MB).
+    # Hasil: objek dengan .text dan .content, seperti requests.Response.
+    import lzma, types, requests
+    asal = "https://raw.githubusercontent.com/kelvindesman/public-files/"
+    calon = [(url, False)]
+    if url.startswith(asal):
+        jalur = url[len(asal):]
+        for awalan in ("refs/heads/main/", "main/"):
+            if jalur.startswith(awalan):
+                jalur = jalur[len(awalan):]
+        cdn = "https://cdn.jsdelivr.net/gh/kelvindesman/public-files@"
+        # .xz dipatok ke commit: jsDelivr @main menolak file ini (batas ukuran paket)
+        calon += [(cdn + "main/" + jalur, False),
+                  (cdn + "010770339060a00277a6021f802d54df1608c2c8/" + jalur + ".xz", True)]
+    galat = []
+    for u, xz in calon:
+        try:
+            r = requests.get(u, timeout=timeout)
+            r.raise_for_status()
+            isi = lzma.decompress(r.content) if xz else r.content
+            if u != url:
+                print("Sumber cadangan dipakai ->", u)
+            return types.SimpleNamespace(content=isi, text=isi.decode("utf-8"))
+        except Exception as e:
+            galat.append(f"{u}: {e}")
+    raise RuntimeError("Data tidak bisa diunduh dari semua sumber: " + " | ".join(galat))
+
+
 def load_data():
     for p in [Path(DATA_NAME), *Path("/kaggle/input").glob(f"**/{DATA_NAME}")]:
         if p.exists():
             return pd.read_csv(p)
     import requests
-    r = requests.get(REPO_RAW, timeout=120); r.raise_for_status()
+    r = _ambil_cermin(REPO_RAW, 120)
     return pd.read_csv(io.StringIO(r.text))
 
 raw = load_data()
@@ -872,7 +902,8 @@ MODEL_CARD = {
     "dibuat": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     "notebook_latih": "kaggle.com/code/kelvindsmn/data-hipotetik-berlabel-ann-lm",
     "status_publikasi": ("Metode (ANN dilatih Levenberg-Marquardt, fitur lag tanpa entropi, skenario S1-S5) "
-                         "sudah dipublikasikan pada paper pertama (ACS). Kode pada paper itu tertinggal: masih "
+                         "berasal dari program pertama (Des 2025); judul/DOI publikasinya belum terverifikasi, "
+                         "konfirmasi ke pembimbing sebelum disitasi. Kode program pertama tertinggal: masih "
                          "memakai scipy least_squares(method='lm') dengan Jacobian numerik dan 1 keluaran sigmoid. "
                          "Model ini dilatih ulang dengan kode yang diperbarui (LM asli, Jacobian analitik)."),
     "label": ("Label berasal dari fault injection: gangguan disuntikkan secara sintetis ke data sensor, "
