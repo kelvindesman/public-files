@@ -1,0 +1,281 @@
+[{"stream_name":"stderr","time":9.818155011,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.818392257,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.818398322,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.818401061,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.600253888,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.600368631,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.600376703,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.600379631,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.290101841,"data":"CEPAT: False | ULANGAN: 3\n"}
+,{"stream_name":"stdout","time":14.324343368,"data":"baris: 10000 | kolom: ['id', 'timestamp', 'suhu_udara_c', 'kelembaban_udara_persen', 'kelembaban_tanah_persen', 'status_waktu', 'status_kesehatan', 'label']\n"}
+,{"stream_name":"stdout","time":14.348581203,"data":"sha256 file gist: 23d39c08d38b4028b548dd13c3636f0432586637a2f77c75b9f5666d08452871\n"}
+,{"stream_name":"stdout","time":14.348622964,"data":"kelembaban_tanah_persen: min -0.50, maks 103.51, rata-rata 55.02, 21.8 % titik di 60–80 %\n"}
+,{"stream_name":"stdout","time":14.76545395,"data":"Chosen random fault type: drift\n"}
+,{"stream_name":"stdout","time":14.765491839,"data":"drift: mask_pos=9999 | in first 10000: 9999 | delta_mean=0.3750 delta_std=0.2165 delta_max=0.7500\n"}
+,{"stream_name":"stdout","time":14.76549717,"data":"overall label rate: 0.9999\n"}
+,{"stream_name":"stdout","time":29.882141321,"data":"grid_h1: [3, 5, 8, 12, 16] | grid_h2: [0, 4, 8, 12] | max_nfev: 40 | n_repeats: 2 | SEARCH_LAGS: 2 | FINAL_LAGS: 5\n"}
+,{"stream_name":"stdout","time":29.882182594,"data":"mesin: 4 CPU logis, RAM 31.3 GB\n"}
+,{"stream_name":"stdout","time":30.082701366,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":30.082742542,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":30.221334842,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":30.221366601,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":30.221371514,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":30.2289694,"data":" skenario  jumlah_input label_target\n"}
+,{"stream_name":"stdout","time":30.229000258,"data":"        1            28   label_auto\n"}
+,{"stream_name":"stdout","time":30.229005016,"data":"        2            31   label_auto\n"}
+,{"stream_name":"stdout","time":30.229008958,"data":"        3            39   label_auto\n"}
+,{"stream_name":"stdout","time":30.229012425,"data":"        4            35   label_auto\n"}
+,{"stream_name":"stdout","time":30.229014813,"data":"        5            28   label_auto\n"}
+,{"stream_name":"stdout","time":30.229017243,"data":"\n"}
+,{"stream_name":"stdout","time":30.229019733,"data":"Daftar input skenario 1:\n"}
+,{"stream_name":"stdout","time":30.229022177,"data":"  - id\n"}
+,{"stream_name":"stdout","time":30.229024456,"data":"  - suhu_udara_c\n"}
+,{"stream_name":"stdout","time":30.229041499,"data":"  - kelembaban_udara_persen\n"}
+,{"stream_name":"stdout","time":30.229044024,"data":"  - label\n"}
+,{"stream_name":"stdout","time":30.229046335,"data":"  - kelembaban_tanah_persen_drift\n"}
+,{"stream_name":"stdout","time":30.229048692,"data":"  - label_fault\n"}
+,{"stream_name":"stdout","time":30.229050941,"data":"  - kelembaban_tanah_persen_diff\n"}
+,{"stream_name":"stdout","time":30.229053807,"data":"  - kelembaban_tanah_persen_lag1\n"}
+,{"stream_name":"stdout","time":30.229056225,"data":"  - kelembaban_tanah_persen_lag2\n"}
+,{"stream_name":"stdout","time":30.229058566,"data":"  - kelembaban_tanah_persen_lag3\n"}
+,{"stream_name":"stdout","time":30.229060833,"data":"  - kelembaban_tanah_persen_lag4\n"}
+,{"stream_name":"stdout","time":30.229063081,"data":"  - kelembaban_tanah_persen_lag5\n"}
+,{"stream_name":"stdout","time":30.229065415,"data":"  - kelembaban_tanah_persen_lag6\n"}
+,{"stream_name":"stdout","time":30.229067661,"data":"  - kelembaban_tanah_persen_lag7\n"}
+,{"stream_name":"stdout","time":30.229069915,"data":"  - kelembaban_tanah_persen_lag8\n"}
+,{"stream_name":"stdout","time":30.229072345,"data":"  - kelembaban_tanah_persen_lag9\n"}
+,{"stream_name":"stdout","time":30.22909547,"data":"  - kelembaban_tanah_persen_lag10\n"}
+,{"stream_name":"stdout","time":30.229102534,"data":"  - kelembaban_tanah_persen_diff_isna\n"}
+,{"stream_name":"stdout","time":30.229106271,"data":"  - kelembaban_tanah_persen_lag1_isna\n"}
+,{"stream_name":"stdout","time":30.229109651999998,"data":"  - kelembaban_tanah_persen_lag2_isna\n"}
+,{"stream_name":"stdout","time":30.229113567,"data":"  - kelembaban_tanah_persen_lag3_isna\n"}
+,{"stream_name":"stdout","time":30.229117434,"data":"  - kelembaban_tanah_persen_lag4_isna\n"}
+,{"stream_name":"stdout","time":30.229121078,"data":"  - kelembaban_tanah_persen_lag5_isna\n"}
+,{"stream_name":"stdout","time":30.229124706,"data":"  - kelembaban_tanah_persen_lag6_isna\n"}
+,{"stream_name":"stdout","time":30.229128324,"data":"  - kelembaban_tanah_persen_lag7_isna\n"}
+,{"stream_name":"stdout","time":30.229131893,"data":"  - kelembaban_tanah_persen_lag8_isna\n"}
+,{"stream_name":"stdout","time":30.229135548,"data":"  - kelembaban_tanah_persen_lag9_isna\n"}
+,{"stream_name":"stdout","time":30.229139353,"data":"  - kelembaban_tanah_persen_lag10_isna\n"}
+,{"stream_name":"stdout","time":31.374286844,"data":"Tabel 1 paper\n"}
+,{"stream_name":"stdout","time":31.374322686,"data":" skenario model  h1  h2  akurasi  presisi  recall    F1\n"}
+,{"stream_name":"stdout","time":31.374328316,"data":"        1     A  12   0    0.997    0.995   0.992 0.994\n"}
+,{"stream_name":"stdout","time":31.374331945,"data":"        1     B  12   4    0.997    0.995   0.992 0.994\n"}
+,{"stream_name":"stdout","time":31.374335198,"data":"        1     C  12   8    0.997    0.995   0.992 0.994\n"}
+,{"stream_name":"stdout","time":31.37433861,"data":"        2     A   3   8    0.999    1.000   0.997 0.999\n"}
+,{"stream_name":"stdout","time":31.374342101,"data":"        2     B   3  12    0.999    1.000   0.997 0.999\n"}
+,{"stream_name":"stdout","time":31.374345767,"data":"        2     C   3   4    0.998    1.000   0.992 0.996\n"}
+,{"stream_name":"stdout","time":31.374349197,"data":"        3     A   5   0    0.997    0.997   0.987 0.992\n"}
+,{"stream_name":"stdout","time":31.374352542,"data":"        3     B   5   4    0.997    0.997   0.987 0.992\n"}
+,{"stream_name":"stdout","time":31.374356264,"data":"        3     C   5   8    0.997    0.997   0.987 0.992\n"}
+,{"stream_name":"stdout","time":31.374359319,"data":"        4     A   5   0    0.997    0.987   0.997 0.992\n"}
+,{"stream_name":"stdout","time":31.374387692,"data":"        4     B   5   4    0.997    0.987   0.997 0.992\n"}
+,{"stream_name":"stdout","time":31.374392684,"data":"        4     C   5   8    0.997    0.987   0.997 0.992\n"}
+,{"stream_name":"stdout","time":31.374396712,"data":"        5     A   3   4    0.997    1.000   1.000 1.000\n"}
+,{"stream_name":"stdout","time":31.374400432,"data":"        5     B   3   8    0.997    1.000   1.000 1.000\n"}
+,{"stream_name":"stdout","time":31.37440407,"data":"        5     C   3   0    0.996    0.999   1.000 0.999\n"}
+,{"stream_name":"stdout","time":31.374407566,"data":"\n"}
+,{"stream_name":"stdout","time":31.374410825,"data":"Tabel 2 paper\n"}
+,{"stream_name":"stdout","time":31.374414685,"data":" skenario  waktu_s  cpu_persen  memori_persen\n"}
+,{"stream_name":"stdout","time":31.374418365,"data":"        1   591.88        78.4           4.80\n"}
+,{"stream_name":"stdout","time":31.374421979,"data":"        2    58.84        86.0           4.81\n"}
+,{"stream_name":"stdout","time":31.374425932,"data":"        3   185.21        81.6           4.81\n"}
+,{"stream_name":"stdout","time":31.374429545,"data":"        4   157.28        82.5           4.81\n"}
+,{"stream_name":"stdout","time":31.374433354,"data":"        5    33.74        50.5           4.81\n"}
+,{"stream_name":"stdout","time":32.412609767,"data":"arsip: https://raw.githubusercontent.com/kelvindesman/public-files/main/archive/paper1_sept2025/final-2_3_sept_2025.ipynb\n"}
+,{"stream_name":"stdout","time":32.412645297,"data":" skenario model  h1  h2  akurasi  presisi  recall     F1  waktu_s  cpu_persen  memori_persen\n"}
+,{"stream_name":"stdout","time":32.41265086,"data":"        1     A   3   0   0.9975   0.9923  1.0000 0.9962   34.354        50.6         5.7869\n"}
+,{"stream_name":"stdout","time":32.412655257,"data":"        1     B   3   4   0.9975   0.9923  1.0000 0.9962   34.354        50.6         5.7869\n"}
+,{"stream_name":"stdout","time":32.412659269,"data":"        1     C   3   8   0.9975   0.9923  1.0000 0.9962   34.354        50.6         5.7869\n"}
+,{"stream_name":"stdout","time":32.412663217,"data":"        2     A   3   0   0.9850   0.9923  0.9974 0.9949   53.679        88.0         5.6430\n"}
+,{"stream_name":"stdout","time":32.412667241,"data":"        2     B   3   4   0.9850   0.9923  0.9974 0.9949   53.679        88.0         5.6430\n"}
+,{"stream_name":"stdout","time":32.412670733,"data":"        2     C   3   8   0.9850   0.9923  0.9974 0.9949   53.679        88.0         5.6430\n"}
+,{"stream_name":"stdout","time":32.412674627,"data":"        3     A   8   4   0.9965   0.9897  0.9948 0.9923  441.696        77.4         5.6477\n"}
+,{"stream_name":"stdout","time":32.412678557,"data":"        3     B   8   8   0.9965   0.9897  0.9948 0.9923  441.696        77.4         5.6477\n"}
+,{"stream_name":"stdout","time":32.412682434,"data":"        3     C   8  12   0.9965   0.9897  0.9948 0.9923  441.696        77.4         5.6477\n"}
+,{"stream_name":"stdout","time":32.412686255,"data":"        4     A   5   0   0.9995   1.0000  1.0000 1.0000  139.351        82.5         5.6479\n"}
+,{"stream_name":"stdout","time":32.412690137,"data":"        4     B   5   4   0.9995   1.0000  1.0000 1.0000  139.351        82.5         5.6479\n"}
+,{"stream_name":"stdout","time":32.412693988,"data":"        4     C   5   8   0.9995   1.0000  1.0000 1.0000  139.351        82.5         5.6479\n"}
+,{"stream_name":"stdout","time":32.412698009,"data":"        5     A   3   0   0.9980   1.0000  0.9923 0.9961   34.308        50.4         5.6479\n"}
+,{"stream_name":"stdout","time":32.412701839,"data":"        5     B   3   4   0.9980   1.0000  0.9923 0.9961   34.308        50.4         5.6479\n"}
+,{"stream_name":"stdout","time":32.41271967,"data":"        5     C   3   8   0.9980   1.0000  0.9923 0.9961   34.308        50.4         5.6479\n"}
+,{"stream_name":"stdout","time":32.586481498,"data":"\n"}
+,{"stream_name":"stdout","time":32.586512738,"data":"=== Scenario 1 ===\n"}
+,{"stream_name":"stdout","time":32.586517267,"data":"[info] Using synthetic 'label_auto' | thr=83.3450 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":177.43640373,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":198.817098723,"data":"\n"}
+,{"stream_name":"stdout","time":198.817140415,"data":"Top 5:\n"}
+,{"stream_name":"stdout","time":198.817146571,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent\n"}
+,{"stream_name":"stdout","time":198.817154468,"data":"Scenario 1        3        0 10000           10000                  10000       0.2 label_auto    0.9975     0.9898     1.0   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165\n"}
+,{"stream_name":"stdout","time":198.817160318,"data":"Scenario 1        3        4 10000           10000                  10000       0.2 label_auto    0.9975     0.9898     1.0   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165\n"}
+,{"stream_name":"stdout","time":198.817165831,"data":"Scenario 1        3        8 10000           10000                  10000       0.2 label_auto    0.9975     0.9898     1.0   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165\n"}
+,{"stream_name":"stdout","time":198.817171203,"data":"\n"}
+,{"stream_name":"stdout","time":198.817175561,"data":"Best config:\n"}
+,{"stream_name":"stdout","time":198.817180633,"data":" {'scenario': 'Scenario 1', 'h1_size': 3, 'h2_size': 0, 'N': 10000, 'dataset_length': 10000, 'dataset_length_bucket': 10000, 'pos_rate': 0.2, 'label_used': 'label_auto', 'accuracy': 0.9975, 'precision': 0.9898, 'recall': 1.0, 'f1_best': 0.9949, 'best_t': 0.925, 'avg_entropy': 0.0022, 'wall_time_s': 21.417, 'cpu_time_s': 0.17, 'cpu_percent': 0.2, 'max_rss_mb': 454.7, 'mem_percent': 1.4165}\n"}
+,{"stream_name":"stdout","time":198.81718668,"data":"\n"}
+,{"stream_name":"stdout","time":198.817191354,"data":"=== Scenario 2 ===\n"}
+,{"stream_name":"stdout","time":198.817195642,"data":"[info] Using synthetic 'label_auto' | thr=83.3450 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":347.562352454,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":372.829057827,"data":"\n"}
+,{"stream_name":"stdout","time":372.829143348,"data":"Top 5:\n"}
+,{"stream_name":"stdout","time":372.829152604,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent\n"}
+,{"stream_name":"stdout","time":372.829162113,"data":"Scenario 2        3        0 10000           10000                  10000       0.2 label_auto     0.999     0.9974     1.0   0.9987   0.142       0.0065       25.302         0.2          0.2       455.5       1.4191\n"}
+,{"stream_name":"stdout","time":372.829167963,"data":"Scenario 2        3        4 10000           10000                  10000       0.2 label_auto     0.999     0.9974     1.0   0.9987   0.142       0.0065       25.302         0.2          0.2       455.5       1.4191\n"}
+,{"stream_name":"stdout","time":372.829196288,"data":"Scenario 2        3        8 10000           10000                  10000       0.2 label_auto     0.999     0.9974     1.0   0.9987   0.142       0.0065       25.302         0.2          0.2       455.5       1.4191\n"}
+,{"stream_name":"stdout","time":372.829223276,"data":"\n"}
+,{"stream_name":"stdout","time":372.829227584,"data":"Best config:\n"}
+,{"stream_name":"stdout","time":372.829232422,"data":" {'scenario': 'Scenario 2', 'h1_size': 3, 'h2_size': 0, 'N': 10000, 'dataset_length': 10000, 'dataset_length_bucket': 10000, 'pos_rate': 0.2, 'label_used': 'label_auto', 'accuracy': 0.999, 'precision': 0.9974, 'recall': 1.0, 'f1_best': 0.9987, 'best_t': 0.142, 'avg_entropy': 0.0065, 'wall_time_s': 25.302, 'cpu_time_s': 0.2, 'cpu_percent': 0.2, 'max_rss_mb': 455.5, 'mem_percent': 1.4191}\n"}
+,{"stream_name":"stdout","time":372.829237988,"data":"\n"}
+,{"stream_name":"stdout","time":372.829241757,"data":"=== Scenario 3 ===\n"}
+,{"stream_name":"stdout","time":372.829245796,"data":"[info] Using synthetic 'label_auto' | thr=83.3450 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":585.512579761,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":618.974548369,"data":"\n"}
+,{"stream_name":"stdout","time":618.974590907,"data":"Top 5:\n"}
+,{"stream_name":"stdout","time":618.974597225,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent\n"}
+,{"stream_name":"stdout","time":618.974605871,"data":"Scenario 3        3        0 10000           10000                  10000       0.2 label_auto    0.9975     0.9974  0.9923   0.9948   0.984        0.004       33.434        0.25          0.2       457.5       1.4253\n"}
+,{"stream_name":"stdout","time":618.974611382,"data":"Scenario 3        3        4 10000           10000                  10000       0.2 label_auto    0.9975     0.9974  0.9923   0.9948   0.984        0.004       33.434        0.25          0.2       457.5       1.4253\n"}
+,{"stream_name":"stdout","time":618.974616362,"data":"Scenario 3        3        8 10000           10000                  10000       0.2 label_auto    0.9975     0.9974  0.9923   0.9948   0.984        0.004       33.434        0.25          0.2       457.5       1.4253\n"}
+,{"stream_name":"stdout","time":618.974621202,"data":"\n"}
+,{"stream_name":"stdout","time":618.9746252,"data":"Best config:\n"}
+,{"stream_name":"stdout","time":618.974628686,"data":" {'scenario': 'Scenario 3', 'h1_size': 3, 'h2_size': 0, 'N': 10000, 'dataset_length': 10000, 'dataset_length_bucket': 10000, 'pos_rate': 0.2, 'label_used': 'label_auto', 'accuracy': 0.9975, 'precision': 0.9974, 'recall': 0.9923, 'f1_best': 0.9948, 'best_t': 0.984, 'avg_entropy': 0.004, 'wall_time_s': 33.434, 'cpu_time_s': 0.25, 'cpu_percent': 0.2, 'max_rss_mb': 457.5, 'mem_percent': 1.4253}\n"}
+,{"stream_name":"stdout","time":618.974632761,"data":"\n"}
+,{"stream_name":"stdout","time":618.974635591,"data":"=== Scenario 4 ===\n"}
+,{"stream_name":"stdout","time":618.97463865,"data":"[info] Using synthetic 'label_auto' | thr=83.3450 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":790.125912814,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":819.111506404,"data":"\n"}
+,{"stream_name":"stdout","time":819.11154698,"data":"Top 5:\n"}
+,{"stream_name":"stdout","time":819.111552332,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent\n"}
+,{"stream_name":"stdout","time":819.111558667,"data":"Scenario 4        3        0 10000           10000                  10000       0.2 label_auto    0.9995        1.0     1.0      1.0   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256\n"}
+,{"stream_name":"stdout","time":819.11158381,"data":"Scenario 4        3        4 10000           10000                  10000       0.2 label_auto    0.9995        1.0     1.0      1.0   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256\n"}
+,{"stream_name":"stdout","time":819.11158823,"data":"Scenario 4        3        8 10000           10000                  10000       0.2 label_auto    0.9995        1.0     1.0      1.0   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256\n"}
+,{"stream_name":"stdout","time":819.111592302,"data":"\n"}
+,{"stream_name":"stdout","time":819.111595494,"data":"Best config:\n"}
+,{"stream_name":"stdout","time":819.111599317,"data":" {'scenario': 'Scenario 4', 'h1_size': 3, 'h2_size': 0, 'N': 10000, 'dataset_length': 10000, 'dataset_length_bucket': 10000, 'pos_rate': 0.2, 'label_used': 'label_auto', 'accuracy': 0.9995, 'precision': 1.0, 'recall': 1.0, 'f1_best': 1.0, 'best_t': 0.832, 'avg_entropy': 0.0052, 'wall_time_s': 29.016, 'cpu_time_s': 0.23, 'cpu_percent': 0.2, 'max_rss_mb': 457.6, 'mem_percent': 1.4256}\n"}
+,{"stream_name":"stdout","time":819.111604058,"data":"\n"}
+,{"stream_name":"stdout","time":819.11160762,"data":"=== Scenario 5 ===\n"}
+,{"stream_name":"stdout","time":819.111611206,"data":"[info] Using synthetic 'label_auto' | thr=83.3450 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":955.024592251,"data":"[info] Using synthetic 'label_auto' | thr=82.8629 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":1009.950128218,"data":"\n"}
+,{"stream_name":"stdout","time":1009.9501733,"data":"Top 5:\n"}
+,{"stream_name":"stdout","time":1009.950180775,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent\n"}
+,{"stream_name":"stdout","time":1009.950188865,"data":"Scenario 5        5        0 10000           10000                  10000       0.2 label_auto    0.9935     0.9921  0.9768   0.9844   0.541       0.0567       55.094        0.38          0.2       457.7       1.4258\n"}
+,{"stream_name":"stdout","time":1009.950195242,"data":"Scenario 5        5        4 10000           10000                  10000       0.2 label_auto    0.9935     0.9921  0.9768   0.9844   0.541       0.0567       55.094        0.38          0.2       457.7       1.4258\n"}
+,{"stream_name":"stdout","time":1009.950201215,"data":"Scenario 5        5        8 10000           10000                  10000       0.2 label_auto    0.9935     0.9921  0.9768   0.9844   0.541       0.0567       55.094        0.38          0.2       457.7       1.4258\n"}
+,{"stream_name":"stdout","time":1009.950206275,"data":"\n"}
+,{"stream_name":"stdout","time":1009.950210792,"data":"Best config:\n"}
+,{"stream_name":"stdout","time":1009.950215971,"data":" {'scenario': 'Scenario 5', 'h1_size': 5, 'h2_size': 0, 'N': 10000, 'dataset_length': 10000, 'dataset_length_bucket': 10000, 'pos_rate': 0.2, 'label_used': 'label_auto', 'accuracy': 0.9935, 'precision': 0.9921, 'recall': 0.9768, 'f1_best': 0.9844, 'best_t': 0.541, 'avg_entropy': 0.0567, 'wall_time_s': 55.094, 'cpu_time_s': 0.38, 'cpu_percent': 0.2, 'max_rss_mb': 457.7, 'mem_percent': 1.4258}\n"}
+,{"stream_name":"stdout","time":1009.950222488,"data":"\n"}
+,{"stream_name":"stdout","time":1009.950228246,"data":"=== Combined top 10 by best F1 ===\n"}
+,{"stream_name":"stdout","time":1009.950232907,"data":"  scenario  h1_size  h2_size     N  dataset_length  dataset_length_bucket  pos_rate label_used  accuracy  precision  recall  f1_best  best_t  avg_entropy  wall_time_s  cpu_time_s  cpu_percent  max_rss_mb  mem_percent  scenario_rank\n"}
+,{"stream_name":"stdout","time":1009.950249371,"data":"Scenario 4        3        0 10000           10000                  10000       0.2 label_auto    0.9995     1.0000  1.0000   1.0000   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256            1.0\n"}
+,{"stream_name":"stdout","time":1009.950254538,"data":"Scenario 4        3        4 10000           10000                  10000       0.2 label_auto    0.9995     1.0000  1.0000   1.0000   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256            1.0\n"}
+,{"stream_name":"stdout","time":1009.950260692,"data":"Scenario 4        3        8 10000           10000                  10000       0.2 label_auto    0.9995     1.0000  1.0000   1.0000   0.832       0.0052       29.016        0.23          0.2       457.6       1.4256            1.0\n"}
+,{"stream_name":"stdout","time":1009.950264985,"data":"Scenario 2        3        0 10000           10000                  10000       0.2 label_auto    0.9990     0.9974  1.0000   0.9987   0.142       0.0065       25.302        0.20          0.2       455.5       1.4191            1.0\n"}
+,{"stream_name":"stdout","time":1009.950268912,"data":"Scenario 2        3        4 10000           10000                  10000       0.2 label_auto    0.9990     0.9974  1.0000   0.9987   0.142       0.0065       25.302        0.20          0.2       455.5       1.4191            1.0\n"}
+,{"stream_name":"stdout","time":1009.950273369,"data":"Scenario 2        3        8 10000           10000                  10000       0.2 label_auto    0.9990     0.9974  1.0000   0.9987   0.142       0.0065       25.302        0.20          0.2       455.5       1.4191            1.0\n"}
+,{"stream_name":"stdout","time":1009.950277147,"data":"Scenario 1        3        0 10000           10000                  10000       0.2 label_auto    0.9975     0.9898  1.0000   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165            1.0\n"}
+,{"stream_name":"stdout","time":1009.950280989,"data":"Scenario 1        3        4 10000           10000                  10000       0.2 label_auto    0.9975     0.9898  1.0000   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165            1.0\n"}
+,{"stream_name":"stdout","time":1009.950284648,"data":"Scenario 1        3        8 10000           10000                  10000       0.2 label_auto    0.9975     0.9898  1.0000   0.9949   0.925       0.0022       21.417        0.17          0.2       454.7       1.4165            1.0\n"}
+,{"stream_name":"stdout","time":1009.950288692,"data":"Scenario 3        3        0 10000           10000                  10000       0.2 label_auto    0.9975     0.9974  0.9923   0.9948   0.984       0.0040       33.434        0.25          0.2       457.5       1.4253            1.0\n"}
+,{"stream_name":"stdout","time":1009.950292812,"data":"\n"}
+,{"stream_name":"stdout","time":1009.950295239,"data":"waktu total run: 977 s\n"}
+,{"stream_name":"stdout","time":1010.050399545,"data":" skenario model  h1  h2  akurasi  presisi  recall     F1  waktu_s  cpu_persen  memori_persen\n"}
+,{"stream_name":"stdout","time":1010.050451381,"data":"        1     A   3   0   0.9975   0.9898  1.0000 0.9949   21.417         0.2         1.4165\n"}
+,{"stream_name":"stdout","time":1010.050457179,"data":"        1     B   3   4   0.9975   0.9898  1.0000 0.9949   21.417         0.2         1.4165\n"}
+,{"stream_name":"stdout","time":1010.050461044,"data":"        1     C   3   8   0.9975   0.9898  1.0000 0.9949   21.417         0.2         1.4165\n"}
+,{"stream_name":"stdout","time":1010.050464621,"data":"        2     A   3   0   0.9990   0.9974  1.0000 0.9987   25.302         0.2         1.4191\n"}
+,{"stream_name":"stdout","time":1010.050504133,"data":"        2     B   3   4   0.9990   0.9974  1.0000 0.9987   25.302         0.2         1.4191\n"}
+,{"stream_name":"stdout","time":1010.050508511,"data":"        2     C   3   8   0.9990   0.9974  1.0000 0.9987   25.302         0.2         1.4191\n"}
+,{"stream_name":"stdout","time":1010.05051253,"data":"        3     A   3   0   0.9975   0.9974  0.9923 0.9948   33.434         0.2         1.4253\n"}
+,{"stream_name":"stdout","time":1010.050516291,"data":"        3     B   3   4   0.9975   0.9974  0.9923 0.9948   33.434         0.2         1.4253\n"}
+,{"stream_name":"stdout","time":1010.050519721,"data":"        3     C   3   8   0.9975   0.9974  0.9923 0.9948   33.434         0.2         1.4253\n"}
+,{"stream_name":"stdout","time":1010.050523433,"data":"        4     A   3   0   0.9995   1.0000  1.0000 1.0000   29.016         0.2         1.4256\n"}
+,{"stream_name":"stdout","time":1010.050527378,"data":"        4     B   3   4   0.9995   1.0000  1.0000 1.0000   29.016         0.2         1.4256\n"}
+,{"stream_name":"stdout","time":1010.050531162,"data":"        4     C   3   8   0.9995   1.0000  1.0000 1.0000   29.016         0.2         1.4256\n"}
+,{"stream_name":"stdout","time":1010.050534945,"data":"        5     A   5   0   0.9935   0.9921  0.9768 0.9844   55.094         0.2         1.4258\n"}
+,{"stream_name":"stdout","time":1010.050538699,"data":"        5     B   5   4   0.9935   0.9921  0.9768 0.9844   55.094         0.2         1.4258\n"}
+,{"stream_name":"stdout","time":1010.050542982,"data":"        5     C   5   8   0.9935   0.9921  0.9768 0.9844   55.094         0.2         1.4258\n"}
+,{"stream_name":"stdout","time":1174.070814079,"data":"drift: 164 s\n"}
+,{"stream_name":"stdout","time":1362.857902705,"data":"spike: 189 s\n"}
+,{"stream_name":"stdout","time":1518.99444348,"data":"bias: 156 s\n"}
+,{"stream_name":"stdout","time":1673.244274656,"data":"hardware: 154 s\n"}
+,{"stream_name":"stdout","time":1673.244311674,"data":"fault_S1  skenario model  h1  h2  akurasi  presisi  recall     F1  waktu_s  cpu_persen  memori_persen\n"}
+,{"stream_name":"stdout","time":1673.244317256,"data":"   drift         1     A   3   0   0.9975   0.9898     1.0 0.9949   21.149         0.2         1.4278\n"}
+,{"stream_name":"stdout","time":1673.244321836,"data":"   drift         1     B   3   4   0.9975   0.9898     1.0 0.9949   21.149         0.2         1.4278\n"}
+,{"stream_name":"stdout","time":1673.244326264,"data":"   drift         1     C   3   8   0.9975   0.9898     1.0 0.9949   21.149         0.2         1.4278\n"}
+,{"stream_name":"stdout","time":1673.244330541,"data":"   spike         1     A   5   0   0.9995   1.0000     1.0 1.0000   57.192         0.2         1.4279\n"}
+,{"stream_name":"stdout","time":1673.244335154,"data":"   spike         1     B   5   4   0.9995   1.0000     1.0 1.0000   57.192         0.2         1.4279\n"}
+,{"stream_name":"stdout","time":1673.244339776,"data":"   spike         1     C   5   8   0.9995   1.0000     1.0 1.0000   57.192         0.2         1.4279\n"}
+,{"stream_name":"stdout","time":1673.244344409,"data":"    bias         1     A   3   0   0.9990   0.9974     1.0 0.9987   22.835         0.2         1.4280\n"}
+,{"stream_name":"stdout","time":1673.244349499,"data":"    bias         1     B   3   4   0.9990   0.9974     1.0 0.9987   22.835         0.2         1.4280\n"}
+,{"stream_name":"stdout","time":1673.244354443,"data":"    bias         1     C   3   8   0.9990   0.9974     1.0 0.9987   22.835         0.2         1.4280\n"}
+,{"stream_name":"stdout","time":1673.244362723,"data":"hardware         1     A   3   0   0.9985   0.9949     1.0 0.9974   25.237         0.2         1.4282\n"}
+,{"stream_name":"stdout","time":1673.244367317,"data":"hardware         1     B   3   4   0.9985   0.9949     1.0 0.9974   25.237         0.2         1.4282\n"}
+,{"stream_name":"stdout","time":1673.244384123,"data":"hardware         1     C   3   8   0.9985   0.9949     1.0 0.9974   25.237         0.2         1.4282\n"}
+,{"stream_name":"stdout","time":2670.978980742,"data":"ulangan 1: 997 s\n"}
+,{"stream_name":"stdout","time":4447.035435767,"data":"ulangan 2: 1776 s\n"}
+,{"stream_name":"stdout","time":5571.145050119,"data":"ulangan 3: 1124 s\n"}
+,{"stream_name":"stdout","time":5571.14512632,"data":" skenario model  h1  h2  akurasi  presisi  recall     F1  waktu_s  cpu_persen  memori_persen  ulangan\n"}
+,{"stream_name":"stdout","time":5571.145136492,"data":"        1     A   3   0   0.9975   0.9898  1.0000 0.9949   21.417         0.2         1.4165        0\n"}
+,{"stream_name":"stdout","time":5571.145141665,"data":"        2     A   3   0   0.9990   0.9974  1.0000 0.9987   25.302         0.2         1.4191        0\n"}
+,{"stream_name":"stdout","time":5571.145146256,"data":"        3     A   3   0   0.9975   0.9974  0.9923 0.9948   33.434         0.2         1.4253        0\n"}
+,{"stream_name":"stdout","time":5571.145151147,"data":"        4     A   3   0   0.9995   1.0000  1.0000 1.0000   29.016         0.2         1.4256        0\n"}
+,{"stream_name":"stdout","time":5571.145156049,"data":"        5     A   5   0   0.9935   0.9921  0.9768 0.9844   55.094         0.2         1.4258        0\n"}
+,{"stream_name":"stdout","time":5571.145161906,"data":"        1     A   3   0   0.9990   0.9974  1.0000 0.9987   22.726         0.2         1.4283        1\n"}
+,{"stream_name":"stdout","time":5571.145167354,"data":"        2     A   3   0   0.9980   0.9974  0.9948 0.9961   25.674         0.2         1.4285        1\n"}
+,{"stream_name":"stdout","time":5571.145173476,"data":"        3     A   5   0   0.9975   0.9923  0.9974 0.9949   91.099         0.2         1.4287        1\n"}
+,{"stream_name":"stdout","time":5571.14517874,"data":"        4     A   3   0   0.9985   0.9949  1.0000 0.9974   29.915         0.2         1.4290        1\n"}
+,{"stream_name":"stdout","time":5571.145183844,"data":"        5     A   3   0   0.9990   1.0000  0.9974 0.9987   22.756         0.2         1.4292        1\n"}
+,{"stream_name":"stdout","time":5571.145188638,"data":"        1     A   3   0   0.9990   0.9974  1.0000 0.9987   21.788         0.2         1.4292        2\n"}
+,{"stream_name":"stdout","time":5571.145193423,"data":"        2     A   5   0   0.9995   1.0000  1.0000 1.0000   63.792         0.2         1.4292        2\n"}
+,{"stream_name":"stdout","time":5571.145198266,"data":"        3     A   5   0   0.9955   0.9822  0.9974 0.9898   86.276         0.2         1.4294        2\n"}
+,{"stream_name":"stdout","time":5571.14520278,"data":"        4     A  16   0   0.9945   0.9749  1.0000 0.9873  803.535         0.1         1.4296        2\n"}
+,{"stream_name":"stdout","time":5571.145207907,"data":"        5     A   3   0   0.9990   0.9974  1.0000 0.9987   23.099         0.2         1.4298        2\n"}
+,{"stream_name":"stdout","time":5571.145212794,"data":"        1     A   3   0   0.9995   1.0000  1.0000 1.0000   24.582         0.2         1.4299        3\n"}
+,{"stream_name":"stdout","time":5571.14521812,"data":"        2     A   8   0   0.9970   0.9923  0.9948 0.9936  138.107         0.2         1.4299        3\n"}
+,{"stream_name":"stdout","time":5571.145223339,"data":"        3     A   5   0   0.9990   1.0000  0.9974 0.9987   96.810         0.2         1.4300        3\n"}
+,{"stream_name":"stdout","time":5571.145230513,"data":"        4     A   3   0   0.9995   1.0000  1.0000 1.0000   29.736         0.2         1.4302        3\n"}
+,{"stream_name":"stdout","time":5571.145235297,"data":"        5     A   3   0   0.9990   0.9974  1.0000 0.9987   23.337         0.2         1.4303        3\n"}
+,{"stream_name":"stdout","time":5571.331997748,"data":" skenario    paper h1/acc/F1   Sep2025 h1/acc/F1 ulang terdekat h1/acc/F1 rentang acc ulangan rentang F1 ulangan  jarak Sep2025  jarak ulang terdekat paper dalam rentang (acc, F1)\n"}
+,{"stream_name":"stdout","time":5571.332031776,"data":"        1 12 / 0.997 / 0.994 3 / 0.9975 / 0.9962      3 / 0.9975 / 0.9949       0.9975–0.9995      0.9949–1.0000         0.0034                0.0037                   tidak tidak\n"}
+,{"stream_name":"stdout","time":5571.332037464,"data":"        2  3 / 0.999 / 0.999 3 / 0.9850 / 0.9949      5 / 0.9995 / 1.0000       0.9970–0.9995      0.9936–1.0000         0.0066                0.0011                         ya ya\n"}
+,{"stream_name":"stdout","time":5571.332041973,"data":"        3  5 / 0.997 / 0.992 8 / 0.9965 / 0.9923      3 / 0.9975 / 0.9948       0.9955–0.9990      0.9898–0.9987         0.0040                0.0023                         ya ya\n"}
+,{"stream_name":"stdout","time":5571.332046503,"data":"        4  5 / 0.997 / 0.992 5 / 0.9995 / 1.0000      3 / 0.9985 / 0.9974       0.9945–0.9995      0.9873–1.0000         0.0066                0.0045                         ya ya\n"}
+,{"stream_name":"stdout","time":5571.332050812,"data":"        5  3 / 0.997 / 1.000 3 / 0.9980 / 0.9961      3 / 0.9990 / 0.9987       0.9935–0.9990      0.9844–0.9987         0.0032                0.0015                      ya tidak\n"}
+,{"stream_name":"stdout","time":5572.238903143,"data":"Tabel 2: paper vs arsip Sep 2025 vs rentang run ulang (mesin ini)\n"}
+,{"stream_name":"stdout","time":5572.238941253,"data":"          paper_waktu_s  paper_cpu_persen  paper_memori_persen  sep2025_waktu_s  sep2025_cpu_persen  sep2025_memori_persen  waktu_s_min  waktu_s_max  cpu_persen_min  cpu_persen_max  memori_persen_min  memori_persen_max\n"}
+,{"stream_name":"stdout","time":5572.238949392,"data":"skenario                                                                                                                                                                                                                  \n"}
+,{"stream_name":"stdout","time":5572.238954059,"data":"1                591.88              78.4                 4.80           34.354                50.6                 5.7869        21.42        24.58             0.2             0.2               1.42               1.43\n"}
+,{"stream_name":"stdout","time":5572.238958513,"data":"2                 58.84              86.0                 4.81           53.679                88.0                 5.6430        25.30       138.11             0.2             0.2               1.42               1.43\n"}
+,{"stream_name":"stdout","time":5572.238963427,"data":"3                185.21              81.6                 4.81          441.696                77.4                 5.6477        33.43        96.81             0.2             0.2               1.43               1.43\n"}
+,{"stream_name":"stdout","time":5572.238968047,"data":"4                157.28              82.5                 4.81          139.351                82.5                 5.6479        29.02       803.54             0.1             0.2               1.43               1.43\n"}
+,{"stream_name":"stdout","time":5572.23897274,"data":"5                 33.74              50.5                 4.81           34.308                50.4                 5.6479        22.76        55.09             0.2             0.2               1.43               1.43\n"}
+,{"stream_name":"stdout","time":5572.396916431,"data":"waktu total notebook: 92.7 menit\n"}
+,{"stream_name":"stderr","time":5578.007719018,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5578.007757872,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5578.197027281,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5578.197054812,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5579.103922844,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5579.279140096,"data":"[NbConvertApp] Writing 3547335 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5582.419123861,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5583.414444912,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":5583.414482064,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.414794044,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.41500216,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.415276505,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.415503808,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.415655199,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.415872565,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.416098341,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.416305912,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.416534516,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.416753158,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.416942897,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.417179374,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.417406844,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.417628689,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.4178367,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.418061729,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.418314091,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.418511261,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5583.418743103,"data":"[NbConvertApp] Writing 633109 bytes to __results__.html\n"}
+]

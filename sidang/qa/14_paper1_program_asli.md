@@ -71,3 +71,20 @@ Sep 2025 run, and the spread of fresh reruns side by side instead.
 - `use_two_layers=False` in the grid, so h2 is only recorded; models A, B and C in one
   scenario are the same network.
 - Methodological caveats are in notebook 17 (`17_Rekonstruksi_Paper_JITK.ipynb`).
+
+## Kaggle run result (version 7, 2026-12-10, 92.7 min, no errors)
+
+Raw outputs and log are in `hasil19/`. Model A, best per scenario (paper h1 / accuracy / F1 vs reruns):
+
+| Scenario | Paper | Sep 2025 archive | Closest rerun | Rerun accuracy range | Rerun F1 range | Paper inside rerun range (acc, F1) |
+|---|---|---|---|---|---|---|
+| 1 | 12 / 0.997 / 0.994 | 3 / 0.9975 / 0.9962 | 3 / 0.9975 / 0.9949 | 0.9975–0.9995 | 0.9949–1.0000 | no, no (paper slightly lower) |
+| 2 | 3 / 0.999 / 0.999 | 3 / 0.9850 / 0.9949 | 5 / 0.9995 / 1.0000 | 0.9970–0.9995 | 0.9936–1.0000 | yes, yes |
+| 3 | 5 / 0.997 / 0.992 | 8 / 0.9965 / 0.9923 | 3 / 0.9975 / 0.9948 | 0.9955–0.9990 | 0.9898–0.9987 | yes, yes |
+| 4 | 5 / 0.997 / 0.992 | 5 / 0.9995 / 1.0000 | 3 / 0.9985 / 0.9974 | 0.9945–0.9995 | 0.9873–1.0000 | yes, yes |
+| 5 | 3 / 0.997 / 1.000 | 3 / 0.9980 / 0.9961 | 3 / 0.9990 / 0.9987 | 0.9935–0.9990 | 0.9844–0.9987 | yes, no (paper F1 1.000 is above every rerun) |
+
+Mean absolute gap to the paper over the four metrics: 0.001–0.005 for the closest rerun.
+Scenario 1 with each fault type fixed: drift F1 0.9949, spike 1.0000, bias 0.9987, hardware 0.9974.
+The chosen hidden size changes between reruns (3, 5, 8, 16), so the paper's h1 values are one draw, not a stable property.
+CPU % on Kaggle reads 0.1–0.2 against about 80 in the paper: the program measures only the parent process CPU time divided by all cores, so worker processes are not counted on Kaggle. Time and memory columns are machine-dependent and are not comparable.
