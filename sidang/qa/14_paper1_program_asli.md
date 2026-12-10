@@ -1,0 +1,73 @@
+# Paper 1 (JITK 2026): where the original program and data live
+
+Paper: Wardhani, L. K., Buono, A., Wahjuni, S., & Syukur, M. (2026). *Evaluation of
+ANN–Levenberg Marquardt Models for Fault Detection in Smart Farming System.* JITK 11(4),
+1053–1060. doi:10.33480/jitk.v11i4.7481.
+
+Written 2026-12-10, after Bu Luh's examiners asked about the paper at her defence and she
+could not find the program (chat 10/12/26). Keep this file up to date so the program is
+never lost again.
+
+## Copies of the program
+
+| Copy | Location | Outputs saved |
+|---|---|---|
+| Repo archive (primary) | `archive/paper1_sept2025/final-2_3_sept_2025.ipynb` | Grid run identical to Colab revision 14 Sep 2025 07.22 |
+| Colab original | Google Drive kelvin111196@gmail.com → *Colab Notebooks* → `final.ipynb` (shared). Revision history has 11 pinned versions, 17 Jul–14 Sep 2025 | Revisions 14 Sep 07.22 and 14 Sep 08.11–09.04 contain grid runs; older revisions have code only |
+| Kaggle | https://www.kaggle.com/code/kelvindsmn/rekonstruksi-paper-jitk-ann-lm (private), built by `build_19_program_asli_paper_jitk_notebook.py` | Rerun on Kaggle CPU |
+| Older local copy | `~/Downloads/final-2 3 sept 2025.ipynb` (same file as the repo archive) | same |
+
+kelvindsmn@gmail.com Drive holds nothing related (checked 2026-12-10).
+
+## Data
+
+`gistfile1.txt` in gist `814fc8bcde1d9768ca0cffa0f248e567`, a single revision
+`9c599b4` (2025-09-02). The gist owner was renamed from `vousmeevoyez` to `kelvindesman`,
+so the URL in the original notebook now 404s. The working URL is:
+
+    https://gist.githubusercontent.com/kelvindesman/814fc8bcde1d9768ca0cffa0f248e567/raw/9c599b4fe444dc5f4f428088cc4a31d46dc00673/gistfile1.txt
+
+SHA-256 `23d39c08d38b4028b548dd13c3636f0432586637a2f77c75b9f5666d08452871`, 10,000 rows,
+columns `id, timestamp, suhu_udara_c, kelembaban_udara_persen, kelembaban_tanah_persen,
+status_waktu, status_kesehatan, label` (label is all 0). The program uses
+`kelembaban_tanah_persen` as the single sensor signal.
+
+This is **not** `tabel_sensor4_generated.csv`. The Dec 2025 code (`final_databaru_optimized.ipynb`)
+and notebook 17 use that 4-sensor file, so their numbers are a different experiment.
+
+## Saved results vs the paper (model A per scenario)
+
+| Scenario | Paper: h1, acc, F1, time, CPU | Colab 14 Sep 07.22 (= repo archive) | Colab 14 Sep 08.11–09.04 |
+|---|---|---|---|
+| S1 | 12, 0.997, 0.994, 591.88 s, 78.4 % | 3, 0.9975, 0.9962, 34.35 s, 50.6 % | 3, 0.999, 0.9987, 40.65 s, 50.2 % |
+| S2 | 3, 0.999, 0.999, 58.84 s, 86.0 % | 3, 0.985, 0.9949, 53.68 s, 88.0 % | 3, 0.999, 0.9987, 58.13 s, 88.4 % |
+| S3 | 5, 0.997, 0.992, 185.21 s, 81.6 % | 8, 0.9965, 0.9923, 441.70 s, 77.4 % | 5, 0.999, 0.9987, 195.14 s, 79.9 % |
+| S4 | 5, 0.997, 0.992, 157.28 s, 82.5 % | 5, 0.9995, 1.000, 139.35 s, 82.5 % | 3, 0.999, 0.9987, 76.44 s, 85.5 % |
+| S5 | 3, 0.997, 1.000, 33.74 s, 50.5 % | 3, 0.998, 0.9961, 34.31 s, 50.4 % | 5, 0.997, 0.9935, 130.79 s, 83.4 % |
+
+The run that produced the paper's exact Table 1 and Table 2 is not saved in any copy we found.
+It was a third run of the same program, probably between these two Colab revisions or in
+Bu Luh's own Colab copy. Ask Bu Luh for her copy if an exact match is ever needed.
+
+## Why a rerun cannot reproduce the exact table
+
+- Scenario 1 picks its fault with `np.random.randint` and no seed.
+- The simulators call `np.random.default_rng(None)`, so every run injects different faults.
+- The grid stops early relative to the global best F1 so far (`early_margin`), so results
+  depend on run order.
+- Time, CPU % and memory % depend on the machine (core count, RAM, other processes).
+
+Do not make the notebook print the paper's numbers. Notebook 19 shows the paper, the saved
+Sep 2025 run, and the spread of fresh reruns side by side instead.
+
+## Facts for the revision
+
+- Notation `[1 h1 h2]`: 1 = one sensor signal (soil moisture). The network's input vector
+  has 28–39 features derived from it (other numeric columns, the faulty signal columns,
+  `label_fault`, diff, lags 1–10, NaN flags). See notebook 19 §1 for the exact list.
+- Target: `label_auto` (moisture in the top 20 %), not the fault label.
+- Split: time order, 60 % train, 20 % validation, 20 % test, no shuffle.
+- Output: 1 sigmoid neuron (fault vs normal). Fault types are not distinguished by the model.
+- `use_two_layers=False` in the grid, so h2 is only recorded; models A, B and C in one
+  scenario are the same network.
+- Methodological caveats are in notebook 17 (`17_Rekonstruksi_Paper_JITK.ipynb`).
