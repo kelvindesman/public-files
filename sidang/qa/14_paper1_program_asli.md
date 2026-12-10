@@ -87,4 +87,4 @@ Raw outputs and log are in `hasil19/`. Model A, best per scenario (paper h1 / ac
 Mean absolute gap to the paper over the four metrics: 0.001–0.005 for the closest rerun.
 Scenario 1 with each fault type fixed: drift F1 0.9949, spike 1.0000, bias 0.9987, hardware 0.9974.
 The chosen hidden size changes between reruns (3, 5, 8, 16), so the paper's h1 values are one draw, not a stable property.
-CPU % on Kaggle reads 0.1–0.2 against about 80 in the paper: the program measures only the parent process CPU time divided by all cores, so worker processes are not counted on Kaggle. Time and memory columns are machine-dependent and are not comparable.
+CPU % on Kaggle reads 0.1–0.2 against about 80 in the paper: most likely because the program counts only the parent process CPU time divided by all cores, so the loky worker processes are not counted (not verified). Time and memory columns are machine-dependent and are not comparable.
