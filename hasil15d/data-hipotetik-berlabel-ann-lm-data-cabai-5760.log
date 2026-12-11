@@ -1,0 +1,81 @@
+[{"stream_name":"stderr","time":7.429685846,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.429740396,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.500081706,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.500129246,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.500133606,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.500136846,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.143079063,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.143109143,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.143112513,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.143115123,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.266440164,"data":"SMOKE = False\n"}
+,{"stream_name":"stdout","time":13.886433618,"data":"sumber : https://gist.githubusercontent.com/kelvindesman/d0549829ec8f18e415734c045134482e/raw/294bd334a02949e31c240b8b47f2854510f94fb9/dataset_sintetis_tanaman_cabai.csv\n"}
+,{"stream_name":"stdout","time":13.886482738,"data":"sha256 : 399066b33a3d554890cc78efa91a859b054a0005a6c281a1d6075c7de5bfa02b\n"}
+,{"stream_name":"stdout","time":14.390343745,"data":"S1    1\n"}
+,{"stream_name":"stdout","time":14.390378005,"data":"S2    4\n"}
+,{"stream_name":"stdout","time":14.390381235,"data":"S3    6\n"}
+,{"stream_name":"stdout","time":14.390383335,"data":"S4    4\n"}
+,{"stream_name":"stdout","time":14.390385165,"data":"S5    1\n"}
+,{"stream_name":"stdout","time":14.390387415,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":14.476724864,"data":"Asersi label lolos untuk 16 kondisi.\n"}
+,{"stream_name":"stdout","time":17.869309389,"data":"latih       3590\n"}
+,{"stream_name":"stdout","time":17.869346299,"data":"validasi    1160\n"}
+,{"stream_name":"stdout","time":17.869351199,"data":"uji         1000\n"}
+,{"stream_name":"stdout","time":17.869354159,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":17.869357009,"data":"sampel episode per bagian: {'latih': 1427, 'validasi': 600, 'uji': 460}\n"}
+,{"stream_name":"stdout","time":17.934545006,"data":"hidden=[6]: max |rel err| Jacobian = 1.30e-05\n"}
+,{"stream_name":"stdout","time":17.934575106,"data":"hidden=[6, 3]: max |rel err| Jacobian = 4.29e-09\n"}
+,{"stream_name":"stdout","time":17.934579476,"data":"Jacobian analitik LOLOS self-check.\n"}
+,{"stream_name":"stdout","time":18.746056809,"data":"[     5s] S1 faulty                     1 layer (6)    F1=0.904 AUC=0.997 FPR=0.007 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":19.623835619,"data":"[     6s] S1 faulty                     2 layer (6,3)  F1=0.917 AUC=0.994 FPR=0.007 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":20.337413876,"data":"[     7s] S2 drift                      1 layer (6)    F1=0.642 AUC=0.587 FPR=0.952 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":21.175052634,"data":"[     8s] S2 drift                      2 layer (6,3)  F1=0.630 AUC=0.559 FPR=1.000 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":21.911036533,"data":"[     9s] S2 spike                      1 layer (6)    F1=0.960 AUC=0.924 FPR=0.000 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":22.813081458,"data":"[    10s] S2 spike                      2 layer (6,3)  F1=0.960 AUC=0.988 FPR=0.000 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":23.557562672,"data":"[    10s] S2 bias                       1 layer (6)    F1=0.663 AUC=0.633 FPR=0.867 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":24.384609514,"data":"[    11s] S2 bias                       2 layer (6,3)  F1=0.647 AUC=0.592 FPR=0.878 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":25.067163403,"data":"[    12s] S2 hardware                   1 layer (6)    F1=0.866 AUC=0.946 FPR=0.007 iter=60 wall=0.5s\n"}
+,{"stream_name":"stdout","time":25.907010082,"data":"[    13s] S2 hardware                   2 layer (6,3)  F1=0.850 AUC=0.955 FPR=0.014 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":26.613225015,"data":"[    13s] S3 bias+malfunc               1 layer (6)    F1=0.713 AUC=0.799 FPR=0.067 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":27.473957256,"data":"[    14s] S3 bias+malfunc               2 layer (6,3)  F1=0.630 AUC=0.761 FPR=1.000 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":28.208036894,"data":"[    15s] S3 spike+malfunc              1 layer (6)    F1=0.765 AUC=0.993 FPR=0.011 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":29.000577286,"data":"[    16s] S3 spike+malfunc              2 layer (6,3)  F1=0.849 AUC=0.947 FPR=0.003 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":29.693080511,"data":"[    16s] S3 spike+bias                 1 layer (6)    F1=0.630 AUC=0.570 FPR=1.000 iter=60 wall=0.5s\n"}
+,{"stream_name":"stdout","time":30.504591274,"data":"[    17s] S3 spike+bias                 2 layer (6,3)  F1=0.658 AUC=0.608 FPR=0.859 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":31.205981244,"data":"[    18s] S3 drift+malfunc              1 layer (6)    F1=0.657 AUC=0.750 FPR=0.294 iter=60 wall=0.5s\n"}
+,{"stream_name":"stdout","time":32.054986588,"data":"[    19s] S3 drift+malfunc              2 layer (6,3)  F1=0.737 AUC=0.833 FPR=0.056 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":32.857416896,"data":"[    20s] S3 drift+bias                 1 layer (6)    F1=0.671 AUC=0.652 FPR=0.820 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":33.673162621,"data":"[    20s] S3 drift+bias                 2 layer (6,3)  F1=0.643 AUC=0.588 FPR=0.917 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":34.387387448,"data":"[    21s] S3 drift+spike                1 layer (6)    F1=0.631 AUC=0.568 FPR=0.998 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":35.186363774,"data":"[    22s] S3 drift+spike                2 layer (6,3)  F1=0.633 AUC=0.584 FPR=0.989 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":35.927719626,"data":"[    23s] S4 spike+bias+malfunc         1 layer (6)    F1=0.738 AUC=0.779 FPR=0.013 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":36.782852174,"data":"[    24s] S4 spike+bias+malfunc         2 layer (6,3)  F1=0.709 AUC=0.782 FPR=0.059 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":37.51300018,"data":"[    24s] S4 drift+bias+malfunc         1 layer (6)    F1=0.739 AUC=0.844 FPR=0.020 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":38.35429653,"data":"[    25s] S4 drift+bias+malfunc         2 layer (6,3)  F1=0.738 AUC=0.806 FPR=0.050 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":39.063336854,"data":"[    26s] S4 spike+drift+malfunc        1 layer (6)    F1=0.763 AUC=0.836 FPR=0.081 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":39.913274029,"data":"[    27s] S4 spike+drift+malfunc        2 layer (6,3)  F1=0.775 AUC=0.839 FPR=0.080 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":40.635018211,"data":"[    27s] S4 drift+spike+bias           1 layer (6)    F1=0.665 AUC=0.721 FPR=0.844 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":41.472503748,"data":"[    28s] S4 drift+spike+bias           2 layer (6,3)  F1=0.662 AUC=0.642 FPR=0.846 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":42.261546358,"data":"[    29s] S5 spike+bias+malfunc+drift   1 layer (6)    F1=0.698 AUC=0.781 FPR=0.107 iter=60 wall=0.6s\n"}
+,{"stream_name":"stdout","time":43.096648064,"data":"[    30s] S5 spike+bias+malfunc+drift   2 layer (6,3)  F1=0.784 AUC=0.842 FPR=0.030 iter=60 wall=0.7s\n"}
+,{"stream_name":"stdout","time":55.576849541,"data":"[    42s] grid 1 layer (6)     F1 val=0.561 uji=0.518 wall=11s\n"}
+,{"stream_name":"stdout","time":76.37068217,"data":"[    63s] grid 1 layer (12)    F1 val=0.556 uji=0.514 wall=21s\n"}
+,{"stream_name":"stdout","time":89.616913948,"data":"[    76s] grid 2 layer (6,3)   F1 val=0.554 uji=0.526 wall=13s\n"}
+,{"stream_name":"stdout","time":118.766534567,"data":"[   105s] grid 2 layer (12,6)  F1 val=0.567 uji=0.530 wall=29s\n"}
+,{"stream_name":"stdout","time":162.060337703,"data":"[   149s] grid 2 layer (16,8)  F1 val=0.571 uji=0.532 wall=43s\n"}
+,{"stream_name":"stdout","time":162.142678135,"data":"-\u003e dipilih (F1 validasi tertinggi): 2 layer (16,8)\n"}
+,{"stream_name":"stdout","time":162.712370081,"data":"33 model disimpan \u0026 dimuat ulang; selisih prob maks = 0.00e+00\n"}
+,{"stream_name":"stdout","time":162.827776788,"data":"Selesai. Wall total 150 s, 26 file di exports/\n"}
+,{"stream_name":"stderr","time":165.852101683,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":165.852138093,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":166.016731068,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":166.016769928,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":166.724668584,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":166.817548368,"data":"[NbConvertApp] Writing 1138856 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":169.193113825,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":169.851522074,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":169.851558514,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":169.851690834,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":169.852019184,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":169.852193904,"data":"[NbConvertApp] Writing 533585 bytes to __results__.html\n"}
+]

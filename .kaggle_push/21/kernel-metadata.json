@@ -1,0 +1,16 @@
+{
+ "id": "kelvindsmn/bukti-label-paper-jitk",
+ "title": "Bukti Label Paper JITK",
+ "code_file": "bukti-label-paper-jitk.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "keywords": [],
+ "dataset_sources": ["kelvindsmn/sidang-bahan"],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": []
+}
