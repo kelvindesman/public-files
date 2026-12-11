@@ -88,3 +88,14 @@ Mean absolute gap to the paper over the four metrics: 0.001–0.005 for the clos
 Scenario 1 with each fault type fixed: drift F1 0.9949, spike 1.0000, bias 0.9987, hardware 0.9974.
 The chosen hidden size changes between reruns (3, 5, 8, 16), so the paper's h1 values are one draw, not a stable property.
 CPU % on Kaggle reads 0.1–0.2 against about 80 in the paper: most likely because the program counts only the parent process CPU time divided by all cores, so the loky worker processes are not counted (not verified). Time and memory columns are machine-dependent and are not comparable.
+
+## The paper 1 grid does not measure fault identification (2026-12-11)
+
+Bu Luh pointed this out on 2026-12-11. Notebook 21 (Kaggle `kelvindsmn/bukti-label-paper-jitk`, output in `hasil21/`) proves it with the original program on the 5,760-row chili data (`dataset_sintetis_tanaman_cabai.csv`, gist `d0549829`, the program's earlier data URL):
+
+- `_prepare_df_for_grid` finds `label` all 0 and trains on `label_auto` (moisture at or above the 80th percentile). `label_fault` goes in as an input column.
+- In scenarios 2-5, 100 % of points carry `label_fault = 1` (bias and drift mark every point), so there is no normal class to identify.
+- A control with no fault injected at all still scores accuracy 0.9974 and F1 0.9957, the same level as the paper's table.
+- With the target switched to `label_fault`, only scenario 1 has two classes (in this run S1 drew hardware: F1 0.970).
+
+The fault-label version is notebook 15c (gist, 10,000 rows) and 15d (chili data, 5,760 rows, Kaggle `kelvindsmn/data-hipotetik-berlabel-ann-lm-data-cabai-5760`, output in `hasil15d/`). 15d F1 for the 2-layer (6,3) model: S1 0.917, S2 0.772, S3 0.692, S4 0.721, S5 0.784. Spike (0.96) and hardware (0.85-0.87) are detected. Drift and bias are not: AUC about 0.55-0.6 with FPR 0.9-1.0, so their F1 of about 0.63-0.66 comes from predicting fault almost everywhere.

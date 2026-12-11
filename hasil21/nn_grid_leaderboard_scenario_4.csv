@@ -1,0 +1,4 @@
+scenario,h1_size,h2_size,N,dataset_length,dataset_length_bucket,pos_rate,label_used,accuracy,precision,recall,f1_best,best_t,avg_entropy,wall_time_s,cpu_time_s,cpu_percent,max_rss_mb,mem_percent
+Scenario 4,5,0,5760,5760,7000,0.2,label_auto,0.9974,0.9914,1.0,0.9957,0.424,0.0652,47.087,0.34,0.2,290.1,0.9039
+Scenario 4,5,4,5760,5760,7000,0.2,label_auto,0.9974,0.9914,1.0,0.9957,0.424,0.0652,47.087,0.34,0.2,290.1,0.9039
+Scenario 4,5,8,5760,5760,7000,0.2,label_auto,0.9974,0.9914,1.0,0.9957,0.424,0.0652,47.087,0.34,0.2,290.1,0.9039

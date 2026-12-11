@@ -1,0 +1,161 @@
+[{"stream_name":"stderr","time":10.155496104,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.155554165,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.155559423,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.155562455,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.07617549,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.076238103,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.076247794,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.076252771,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.898806113,"data":"CEPAT: False\n"}
+,{"stream_name":"stdout","time":14.657492675,"data":"baris: 5760 | sha256: 399066b33a3d554890cc78efa91a859b054a0005a6c281a1d6075c7de5bfa02b\n"}
+,{"stream_name":"stdout","time":14.896867206,"data":"Chosen random fault type: hardware\n"}
+,{"stream_name":"stdout","time":14.896906096,"data":"hardware: mask_pos=1529 | in first 5760: 1529 | delta_mean=-0.0791 delta_std=16.2752 delta_max=89.2900\n"}
+,{"stream_name":"stdout","time":14.896912192,"data":"overall label rate: 0.26545138888888886\n"}
+,{"stream_name":"stdout","time":25.347815401,"data":"kolom 'label' di data: {0: 5760}\n"}
+,{"stream_name":"stdout","time":25.347890856,"data":"[info] Using synthetic 'label_auto' | thr=83.3460 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":25.347898303,"data":"input skenario 1: ['id', 'suhu_udara_c', 'kelembaban_udara_persen', 'kelembaban_tanah_persen_hardware', 'label_fault', 'kelembaban_tanah_persen_diff', 'kelembaban_tanah_persen_lag1', 'kelembaban_tanah_persen_lag2']\n"}
+,{"stream_name":"stdout","time":25.347905316,"data":" skenario label dipakai grid  porsi label_auto=1  porsi label_fault=1 label_auto sama dengan label_fault label_fault jadi input?  jumlah input\n"}
+,{"stream_name":"stdout","time":25.347910169,"data":"        1         label_auto                 0.2                0.265                             64.0 %                      ya             8\n"}
+,{"stream_name":"stdout","time":25.347914463,"data":"        2         label_auto                 0.2                1.000                             20.0 %                      ya            11\n"}
+,{"stream_name":"stdout","time":25.347918228,"data":"        3         label_auto                 0.2                1.000                             20.0 %                      ya            19\n"}
+,{"stream_name":"stdout","time":25.347922634,"data":"        4         label_auto                 0.2                1.000                             20.0 %                      ya            15\n"}
+,{"stream_name":"stdout","time":25.347927253,"data":"        5         label_auto                 0.2                1.000                             20.0 %                      ya             8\n"}
+,{"stream_name":"stderr","time":78.531034931,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":78.835431151,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":78.835465015,"data":"\n"}
+,{"stream_name":"stderr","time":78.83647422,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":79.184934964,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":79.388426562,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":79.388478547,"data":"\n"}
+,{"stream_name":"stderr","time":79.388485253,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":100.454054013,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":100.657455857,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":100.657497543,"data":"\n"}
+,{"stream_name":"stderr","time":100.657504278,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":101.308045172,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":101.511617654,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":101.511653386,"data":"\n"}
+,{"stream_name":"stderr","time":101.511657989,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stdout","time":159.27523605,"data":"[info] Using synthetic 'label_auto' | thr=83.3460 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":159.27529006,"data":"[info] Using synthetic 'label_auto' | thr=83.6400 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":159.275297556,"data":"           scenario  h1_size  accuracy  precision  recall  f1_best\n"}
+,{"stream_name":"stdout","time":159.275302699,"data":"kontrol tanpa fault        5    0.9974     0.9914     1.0   0.9957\n"}
+,{"stream_name":"stdout","time":159.275308482,"data":"(134 s)\n"}
+,{"stream_name":"stdout","time":159.701873152,"data":"jumlah kelas label_fault per skenario: {1: 2, 2: 1, 3: 1, 4: 1, 5: 1}\n"}
+,{"stream_name":"stderr","time":206.398133604,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":206.701873882,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":206.701950807,"data":"\n"}
+,{"stream_name":"stderr","time":206.701957837,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":207.06874522,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":207.272253187,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":207.272318119,"data":"\n"}
+,{"stream_name":"stderr","time":207.272325032,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":224.570880008,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":224.774382758,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":224.774422917,"data":"\n"}
+,{"stream_name":"stderr","time":224.774429151,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":225.041074066,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":225.244566629,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":225.244624041,"data":"\n"}
+,{"stream_name":"stderr","time":225.244629459,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stdout","time":254.046316096,"data":"(tidak ada label_auto: target = label asli dari kolom label_fault)\n"}
+,{"stream_name":"stdout","time":254.046355497,"data":"  scenario  h1_size  accuracy  precision  recall  f1_best\n"}
+,{"stream_name":"stdout","time":254.046363016,"data":"Scenario 1        3    0.9844     0.9963  0.9443   0.9696\n"}
+,{"stream_name":"stdout","time":254.046369534,"data":"(94 s)\n"}
+,{"stream_name":"stdout","time":254.046375601,"data":"Scenario 2: label_fault hanya satu kelas (porsi fault = 1.000) -\u003e tidak bisa diukur\n"}
+,{"stream_name":"stdout","time":254.046382519,"data":"Scenario 3: label_fault hanya satu kelas (porsi fault = 1.000) -\u003e tidak bisa diukur\n"}
+,{"stream_name":"stdout","time":254.046388458,"data":"Scenario 4: label_fault hanya satu kelas (porsi fault = 1.000) -\u003e tidak bisa diukur\n"}
+,{"stream_name":"stdout","time":254.046394575,"data":"Scenario 5: label_fault hanya satu kelas (porsi fault = 1.000) -\u003e tidak bisa diukur\n"}
+,{"stream_name":"stderr","time":709.024153055,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":709.318681398,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":709.318720342,"data":"\n"}
+,{"stream_name":"stderr","time":709.318726622,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":709.411557587,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":709.614926273,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":709.614965777,"data":"\n"}
+,{"stream_name":"stderr","time":709.614972009,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":725.550878687,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":725.754240755,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":725.754291217,"data":"\n"}
+,{"stream_name":"stderr","time":725.754297846,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":725.848920907,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":726.052026757,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":726.052067812,"data":"\n"}
+,{"stream_name":"stderr","time":726.052074083,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":857.75647097,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":857.864845155,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":858.076377053,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":858.076449502,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":858.076457053,"data":"\n"}
+,{"stream_name":"stderr","time":858.076474066,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":858.076478677,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.64436934,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.823124885,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.847854812,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.847911482,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.847917423,"data":"\n"}
+,{"stream_name":"stderr","time":863.847921636,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":863.847926224,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.274729404,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.506388305,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.575763158,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.575810673,"data":"\n"}
+,{"stream_name":"stderr","time":895.57581777,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.709961223,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":895.710000797,"data":"\n"}
+,{"stream_name":"stderr","time":895.710007168,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.430135295,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.529362468,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.633884517,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.633945317,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.633952421,"data":"\n"}
+,{"stream_name":"stderr","time":915.633957717,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":915.633963156,"data":"/tmp/ipykernel_16/912790462.py:8: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stdout","time":972.40803461,"data":"[info] Using synthetic 'label_auto' | thr=83.3460 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":972.40807091,"data":"[info] Using synthetic 'label_auto' | thr=83.6400 | pos_rate=0.200\n"}
+,{"stream_name":"stdout","time":972.40807796,"data":"  scenario  h1_size  accuracy  precision  recall  f1_best\n"}
+,{"stream_name":"stdout","time":972.408082712,"data":"Scenario 1        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.408087812,"data":"Scenario 2        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.408092501,"data":"Scenario 3        3    0.9974     0.9914     1.0   0.9957\n"}
+,{"stream_name":"stdout","time":972.408098408,"data":"Scenario 4        5    0.9974     0.9914     1.0   0.9957\n"}
+,{"stream_name":"stdout","time":972.408114132,"data":"Scenario 5        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.408118308,"data":"(718 s)\n"}
+,{"stream_name":"stdout","time":972.640960585,"data":"Bukti 1: label grid = ['label_auto'] | label_fault jadi input: ['ya']\n"}
+,{"stream_name":"stdout","time":972.64100023,"data":"Bukti 2: tanpa fault sama sekali -\u003e akurasi 0.9974, F1 0.9957\n"}
+,{"stream_name":"stdout","time":972.641010591,"data":"Bukti 3: dengan target label_fault -\u003e\n"}
+,{"stream_name":"stdout","time":972.641013541,"data":"  scenario  h1_size  accuracy  precision  recall  f1_best\n"}
+,{"stream_name":"stdout","time":972.641016505,"data":"Scenario 1        3    0.9844     0.9963  0.9443   0.9696\n"}
+,{"stream_name":"stdout","time":972.641019354,"data":"Pembanding label paper (label_auto):\n"}
+,{"stream_name":"stdout","time":972.641022117,"data":"  scenario  h1_size  accuracy  precision  recall  f1_best\n"}
+,{"stream_name":"stdout","time":972.641024885,"data":"Scenario 1        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.641027951,"data":"Scenario 2        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.641030587,"data":"Scenario 3        3    0.9974     0.9914     1.0   0.9957\n"}
+,{"stream_name":"stdout","time":972.641033313,"data":"Scenario 4        5    0.9974     0.9914     1.0   0.9957\n"}
+,{"stream_name":"stdout","time":972.641035943,"data":"Scenario 5        5    0.9991     1.0000     1.0   1.0000\n"}
+,{"stream_name":"stdout","time":972.641038709,"data":"waktu total: 16.0 menit\n"}
+,{"stream_name":"stderr","time":978.920835226,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":978.920879811,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":979.148649505,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":979.148685203,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":980.140792115,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":980.364786108,"data":"[NbConvertApp] Writing 6336108 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":983.857175393,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":984.930499079,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":984.930554011,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.931023467,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.931432385,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.931811573,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.93230481,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.932767204,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.933273312,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.933562796,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.933897358,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.934289077,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.934660235,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.934963879,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.935385489,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.935781259,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.93609395,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.936412945,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":984.936870292,"data":"[NbConvertApp] Writing 516451 bytes to __results__.html\n"}
+]
